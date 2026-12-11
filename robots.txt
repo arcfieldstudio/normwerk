@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://normwerk.arcfield.studio/sitemap.xml
